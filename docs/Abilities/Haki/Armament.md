@@ -8,7 +8,7 @@ Armament Haki is automatically unlocked but must be leveled up before any of the
 
 ## Level 2: Coating
 
-Coating is unlocked at Armament Level 2. The user coats their fist in a black hardened coating, significantly increasing the damage dealt by unarmed strikes for the duration of the ability. This ability requires the right hand to be empty in order to be activated.
+Coating is unlocked at Armament Level 2. The user coats their fist in a black hardened coating, significantly increasing the damage dealt by unarmed strikes for the duration of the ability. This ability requires the right hand to be empty or have an impact weapon equipped in order to be activated.
 
 | Level | Damage Increase | Duration   | Cooldown   | Hunger Cost |
 |-------|-----------------|------------|------------|-------------|
@@ -20,7 +20,7 @@ Coating is unlocked at Armament Level 2. The user coats their fist in a black ha
 
 ## Level 4: Imbuing
 
-Imbuing is unlocked at Armament Level 4. The user channels Armament Haki into a held sword, coating the blade in a black hardened layer that greatly increases the damage dealt by sword strikes for the duration of the ability. This ability requires a sword item to be held in order to be activated.
+Imbuing is unlocked at Armament Level 4. The user channels Armament Haki into a held sword, coating the blade in a black hardened layer that greatly increases the damage dealt by sword strikes for the duration of the ability. This ability requires a sword item (except impact weapon) to be held in order to be activated.
 
 | Level | Damage Increase | Duration   | Cooldown   | Hunger Cost |
 |-------|-----------------|------------|------------|-------------|

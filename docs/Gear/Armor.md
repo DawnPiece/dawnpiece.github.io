@@ -33,6 +33,19 @@ The following chart gives some examples on how much damage you receive compared 
 | 100      | 92.59  | 86.21    | 75.76 | 60.98 | 43.86     | 28.09    |
 | 200      | 185.19 | 172.41   | 151.52| 121.95| 87.72     | 56.18    |
 
+## Equipping Armor
+
+You are required to reach a certain player level before you can equip or upgrade certain tiers of armor.
+
+| Tier      | Player Level |
+|-----------|--------------|
+| Common    | 0            |
+| Uncommon  | 50           |
+| Rare      | 100          |
+| Epic      | 200          |
+| Legendary | 300          |
+| Mythical  | 400          |
+
 ## Armor Upgrading
 
 Requires Belly, Damage Received, and the Required Orb. Mythical tier cannot be upgraded.

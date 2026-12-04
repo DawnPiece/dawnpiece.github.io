@@ -2,13 +2,9 @@
 
 The Brawler Style is based on abilities used by Fullbody, Lao G, Wanze, Ideo, Don Chinjao, Sabo, Garp, and other powerful hand-to-hand combatants. This page lists all of the abilities associated with the Brawler Style.
 
-## Passives
-
-All Impact Type Weapons deal an extra 1 damage per hit per level. Upon reaching the max style level 60, Impact Weapons will do an additional 60 damage per melee hit.
-
 ## Requirements
 
-This style is automatically unlocked. You are required to be holding an Impact Type Weapon to use all Brawler abilities. Some abilities may have specific requirements that are listed below.
+This style is automatically unlocked. You are required to be holding an Impact Type Weapon to use all Brawler abilities and you cannot use another type of weapon for melee purposes as long as this style is active. Some abilities may have specific requirements that are listed below.
 
 ## Level 0: Tekken
 

@@ -25,9 +25,77 @@ Skill points can be assigned in the Main Menu. Each ability maxes out at Level 5
 | 7 | Gunslinger                              | Ranged      |
 | 8 | Martial Artist                          | Weaponless  |
 
+## Passives
+
+Melee Weapons gain additional damage based on the weapon type listed above and level of the style. For example, a level 10 Swordsman will see their Slash Weapon damage increase by 6 points. See the chart below for how many points you get at each level. Upon reaching the max style level 60, Melee Weapons will do an additional 60 damage per melee hit.
+
+| Level | Damage Point | Cumulative Damage Points|
+|-------|--------------|-------------------------|
+| 0     | 0            | 0                       |
+| 1     | 0            | 0                       |
+| 2     | 1            | 1                       |
+| 3     | 0            | 1                       |
+| 4     | 1            | 2                       |
+| 5     | 0            | 2                       |
+| 6     | 1            | 3                       |
+| 7     | 0            | 3                       |
+| 8     | 1            | 4                       |
+| 9     | 0            | 4                       |
+| 10    | 2            | 6                       |
+| 11    | 0            | 6                       |
+| 12    | 1            | 7                       |
+| 13    | 0            | 7                       |
+| 14    | 1            | 8                       |
+| 15    | 0            | 8                       |
+| 16    | 1            | 9                       |
+| 17    | 0            | 9                       |
+| 18    | 1            | 10                      |
+| 19    | 0            | 10                      |
+| 20    | 2            | 12                      |
+| 21    | 0            | 12                      |
+| 22    | 1            | 13                      |
+| 23    | 0            | 13                      |
+| 24    | 1            | 14                      |
+| 25    | 0            | 14                      |
+| 26    | 1            | 15                      |
+| 27    | 0            | 15                      |
+| 28    | 1            | 16                      |
+| 29    | 0            | 16                      |
+| 30    | 2            | 18                      |
+| 31    | 1            | 19                      |
+| 32    | 1            | 20                      |
+| 33    | 1            | 21                      |
+| 34    | 1            | 22                      |
+| 35    | 1            | 23                      |
+| 36    | 1            | 24                      |
+| 37    | 1            | 25                      |
+| 38    | 1            | 26                      |
+| 39    | 1            | 27                      |
+| 40    | 2            | 29                      |
+| 41    | 1            | 30                      |
+| 42    | 1            | 31                      |
+| 43    | 1            | 32                      |
+| 44    | 1            | 33                      |
+| 45    | 1            | 34                      |
+| 46    | 1            | 35                      |
+| 47    | 1            | 36                      |
+| 48    | 1            | 37                      |
+| 49    | 1            | 38                      |
+| 50    | 2            | 40                      |
+| 51    | 2            | 42                      |
+| 52    | 2            | 44                      |
+| 53    | 2            | 46                      |
+| 54    | 2            | 48                      |
+| 55    | 2            | 50                      |
+| 56    | 2            | 52                      |
+| 57    | 2            | 54                      |
+| 58    | 2            | 56                      |
+| 59    | 2            | 58                      |
+| 60    | 2            | 60                      |
+
 ## Experience Progression
 
-Every style uses the same XP table:
+Every style uses the same XP table for leveling purposes:
 
 | Level | Total XP  | Per Level |
 |-------|-----------|-----------|

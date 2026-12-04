@@ -2,13 +2,9 @@
 
 The Swordsman Style is based on abilities that the Akazaya, Hatchan, Hyouzou, Rockstar, Cavendish, Hyogoro, Kozuki Oden and Roronoa Zoro use. This page lists all of the abilities associated with the Swordsman Style.
 
-## Passives
-
-All Slash Type Weapons deal an extra 1 damage per hit per level. Upon reaching the max style level 60, Slash Weapons will do an additional 60 damage per melee hit.
-
 ## Requirements
 
-This style is automatically unlocked. You are required to be holding a Slash Type Weapon to use all Swordsman abilities. Some abilities may have specific requirements that are listed below.
+This style is automatically unlocked. You are required to be holding a Slash Type Weapon to use all Swordsman abilities and you cannot use another type of weapon for melee purposes as long as this style is active. Some abilities may have specific requirements that are listed below.
 
 ## Level 0: Modoku no Ken
 
