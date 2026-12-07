@@ -27,9 +27,10 @@ When a player is level 10, their devil fruit is considered awakened. To help rea
 
 ## Common Devil Fruits
 
-1. [Sube Sube no Mi](/Abilities/DevilFruit/SubeSubeNoMi)
+1. [Baku Baku no Mi](/Abilities/DevilFruit/BakuBakuNoMi)
+2. [Sube Sube no Mi](/Abilities/DevilFruit/SubeSubeNoMi)
 
-Future Fruits: Awa Awa (Khalifa), Baku Baku (Wapol), Bane Bane (Bellamy), Inu Inu Dachshund (Lassoo), Chiyu Chiyu (Mansherry), Horo Horo (Perona), Toki Toki (Toki), Noro Noro (Foxy), Suke Suke (Absalom/Shiryu), Nagi Nagi (Rosinante), Mane Mane (Mr. 2), Doa Doa (Blueno), Shari Shari (Sharinguru), Sui Sui (Senor Pink), Poke Poke (Blamenco), Woshu Woshu (Tsuru), Fuku Fuku (Kin'emon), Hobi Hobi (Sugar), Nui Nui (Leo), Giro Giro (Viola), Ato Ato (Giolla), Jake Jake (Kelly Funk), Memo Memo (Pudding), Kuku Kuku (Streusen), Kobu Kobu (Belo Betty), Kibi Kibi (Tama), Nori Nori (Bluegrass)
+Future Fruits: Awa Awa (Khalifa), Bane Bane (Bellamy), Inu Inu Dachshund (Lassoo), Chiyu Chiyu (Mansherry), Horo Horo (Perona), Toki Toki (Toki), Noro Noro (Foxy), Suke Suke (Absalom/Shiryu), Nagi Nagi (Rosinante), Mane Mane (Mr. 2), Doa Doa (Blueno), Shari Shari (Sharinguru), Sui Sui (Senor Pink), Poke Poke (Blamenco), Woshu Woshu (Tsuru), Fuku Fuku (Kin'emon), Hobi Hobi (Sugar), Nui Nui (Leo), Giro Giro (Viola), Ato Ato (Giolla), Jake Jake (Kelly Funk), Memo Memo (Pudding), Kuku Kuku (Streusen), Kobu Kobu (Belo Betty), Kibi Kibi (Tama), Nori Nori (Bluegrass)
 
 | Level | Total XP | Per Level |
 |-------|----------|-----------|
@@ -104,7 +105,9 @@ Future Fruits: Karu Karu (Urouge), Bari Bari (Bartolomeo), Bisu Bisu (Cracker), 
 
 ## Legendary Devil Fruits
 
-Future Fruits: Kumo Kumo Rosamygale (Black Maria), Gasu Gasu (Caesar), Mera Mera (Ace), Mochi Mochi (Katakuri), Ryu Ryu Pteranodon (King), Yuki Yuki (Monet), Doku Doku (Magellan), Ryu Ryu Allosaurus (X Drake), Nikyu Nikyu (Kuma), Zushi Zushi (Fujitora), Fuwa Fuwa (Shiki), Mori Mori (Ryokugyu), Susu Susu (Karasu), Ryu Ryu Spinosaurus (Page 1), Ryu Ryu Pachycephalosaurus (Ulti), Ryu Ryu Triceratops (Sasaki), Ryu Ryu Brachiosaurus (Queen), Zou Zou Mammoth (Jack), Suna Suna (Crocodile), Ito Ito (Doffy), Jiki Jiki (Kid), Moku Moku (Smoker), Numa Numa (Caribou), Kira Kira (Jozu), Neko Neko Saber Tiger (Who's Who), Shiro Shiro (Bege), Kage Kage (Moria)
+Future Fruits: Kumo Kumo Rosamygale (Black Maria), Gasu Gasu (Caesar), Mochi Mochi (Katakuri), Ryu Ryu Pteranodon (King), Yuki Yuki (Monet), Doku Doku (Magellan), Ryu Ryu Allosaurus (X Drake), Nikyu Nikyu (Kuma), Zushi Zushi (Fujitora), Fuwa Fuwa (Shiki), Mori Mori (Ryokugyu), Susu Susu (Karasu), Ryu Ryu Spinosaurus (Page 1), Ryu Ryu Pachycephalosaurus (Ulti), Ryu Ryu Triceratops (Sasaki), Ryu Ryu Brachiosaurus (Queen), Zou Zou Mammoth (Jack), Suna Suna (Crocodile), Ito Ito (Doffy), Jiki Jiki (Kid), Moku Moku (Smoker), Numa Numa (Caribou), Kira Kira (Jozu), Neko Neko Saber Tiger (Who's Who), Shiro Shiro (Bege), Kage Kage (Moria)
+
+1. [Mera Mera no Mi](/Abilities/DevilFruit/MeraMeraNoMi)
 
 | Level | Total XP | Per Level |
 |-------|----------|-----------|
@@ -121,7 +124,9 @@ Future Fruits: Kumo Kumo Rosamygale (Black Maria), Gasu Gasu (Caesar), Mera Mera
 
 ## Mythical Devil Fruits
 
-Future Fruits: Tori Tori Phoenix (Marco), Yami Yami (Blackbeard), Gomu Gomu (Luffy), Soru Soru (Big Mom), Gura Gura (Blackbeard/Whitebeard), Hito Hito Daibutsu (Sengoku), Uo Uo Seiryu (Kaido), Inu Inu Kyubi (Catarina Devon), Hebi Hebi Yamata (Orochi), Hito Hito Onyudo (Onimaru), Inu Inu Okuchi (Yamato), Uma Uma Pegasus (Stronger), Ryu Ryu Kirin (Killingham), Ryu Ryu Niddhoggr (Loki), Ushi Ushi Gyuki (Saturn), Mushi Mushi Sandworm (Ju Peter), Uma Uma Bakotsu (Nusjuro), Tori Tori Itsumade (Mars), Buta Buta Houki (Warcury), Inu Inu Cerberus (Shamrock's Sword), Risu Risu Ratatoskr (Ragnir), Tori Tori Nue (Toratsugu), Magu Magu (Akainu), Goro Goro (Enel), Hie Hie (Aokiji), Pika Pika (Kizaru), Ope Ope (Law)
+1. [Goro Goro no Mi](/Abilities/DevilFruit/GoroGoroNoMi)
+
+Future Fruits: Tori Tori Phoenix (Marco), Yami Yami (Blackbeard), Gomu Gomu (Luffy), Soru Soru (Big Mom), Gura Gura (Blackbeard/Whitebeard), Hito Hito Daibutsu (Sengoku), Uo Uo Seiryu (Kaido), Inu Inu Kyubi (Catarina Devon), Hebi Hebi Yamata (Orochi), Hito Hito Onyudo (Onimaru), Inu Inu Okuchi (Yamato), Uma Uma Pegasus (Stronger), Ryu Ryu Kirin (Killingham), Ryu Ryu Niddhoggr (Loki), Ushi Ushi Gyuki (Saturn), Mushi Mushi Sandworm (Ju Peter), Uma Uma Bakotsu (Nusjuro), Tori Tori Itsumade (Mars), Buta Buta Houki (Warcury), Inu Inu Cerberus (Shamrock's Sword), Risu Risu Ratatoskr (Ragnir), Tori Tori Nue (Toratsugu), Magu Magu (Akainu), Hie Hie (Aokiji), Pika Pika (Kizaru), Ope Ope (Law)
 
 | Level | Total XP | Per Level |
 |-------|----------|-----------|
