@@ -19,7 +19,7 @@ All devil fruits level up by using the abilities. Experience is tracked by the d
 
 ## Skill Points
 
-Skill points can be assigned in the Main Menu. Each ability maxes out at Level 5 costing 10 skill points total. Maxing out all abilities requires reaching max fruit level.
+Skill points can be assigned in the Main Menu. Each ability maxes out at Level 5 costing 10 skill points total. Maxing out all abilities requires reaching max fruit level so choose skills wisely as you level up.
 
 ## Awakenings
 
@@ -28,7 +28,8 @@ When a player is level 10, their devil fruit is considered awakened. To help rea
 ## Common Devil Fruits
 
 1. [Baku Baku no Mi](/Abilities/DevilFruit/BakuBakuNoMi)
-2. [Sube Sube no Mi](/Abilities/DevilFruit/SubeSubeNoMi)
+2. [Gomu Gomu no Mi, Model: Gear One](/Abilities/DevilFruit/GomuGomuNoMiModelGearOne)
+3. [Sube Sube no Mi](/Abilities/DevilFruit/SubeSubeNoMi)
 
 Future Fruits: Awa Awa (Khalifa), Bane Bane (Bellamy), Inu Inu Dachshund (Lassoo), Chiyu Chiyu (Mansherry), Horo Horo (Perona), Toki Toki (Toki), Noro Noro (Foxy), Suke Suke (Absalom/Shiryu), Nagi Nagi (Rosinante), Mane Mane (Mr. 2), Doa Doa (Blueno), Shari Shari (Sharinguru), Sui Sui (Senor Pink), Poke Poke (Blamenco), Woshu Woshu (Tsuru), Fuku Fuku (Kin'emon), Hobi Hobi (Sugar), Nui Nui (Leo), Giro Giro (Viola), Ato Ato (Giolla), Jake Jake (Kelly Funk), Memo Memo (Pudding), Kuku Kuku (Streusen), Kobu Kobu (Belo Betty), Kibi Kibi (Tama), Nori Nori (Bluegrass)
 
@@ -48,7 +49,8 @@ Future Fruits: Awa Awa (Khalifa), Bane Bane (Bellamy), Inu Inu Dachshund (Lassoo
 ## Uncommon Devil Fruits
 
 1. [Bomu Bomu no Mi](/Abilities/DevilFruit/BomuBomuNoMi)
-2. [Toge Toge no Mi](/Abilities/DevilFruit/TogeTogeNoMi)
+2. [Gomu Gomu no Mi, Model: Gear Two](/Abilities/DevilFruit/GomuGomuNoMiModelGearTwo)
+3. [Toge Toge no Mi](/Abilities/DevilFruit/TogeTogeNoMi)
 
 Future Fruits: Supa Supa (Mr. 1), Uma Uma (Pierre), Kilo Kilo (Miss Valentine), Beri Beri (Very Good), Ushi Ushi Bison (Dalton), Ushi Ushi Giraffe (Kaku), Mushi Mushi Caterpillar (Epoida), Inu Inu Dalmatian (Dalmatian), Rako Rako (Pomsky), Mogu Mogu (Drophy), Ushi Ushi (Minotaurus), Sabi Sabi (Shu), Kuma Kuma Koala (Minokoala), Inu Inu Chihuahua (Minochihuahua), Mato Mato (Vander Decken), Guru Guru (Buffalo), Zou Zou (Funkfreed), Hira Hira (Diamante), Sara Sara Axolotl (Smiley), Nomi Nomi (Vegapunk), Buku Buku (Mont D'or), Iku Iku (Biblo), Gocha Gocha (Newshi), Mushi Mushi Suzumebachi (Bian), Mushi Mushi Kabutomushi (Kabu), Muchi Muchi (Kujaku)
 
@@ -68,6 +70,7 @@ Future Fruits: Supa Supa (Mr. 1), Uma Uma (Pierre), Kilo Kilo (Miss Valentine), 
 ## Rare Devil Fruits
 
 1. [Doru Doru no Mi](/Abilities/DevilFruit/DoruDoruNoMi)
+2. [Gomu Gomu no Mi, Model: Gear Three](/Abilities/DevilFruit/GomuGomuNoMiModelGearThree)
 
 Future Fruits: Gabu Gabu (Vasco Shot), Toshi Toshi (Bonney), Oto Oto (Apoo), Uma Uma Zebra (Minozebra), Horu Horu (Ivankov), Buki Buki (Baby 5), Bata Bata (Galette), Kuri Kuri (Opera), Tsutsu Tsutsu (Urban), Choki Choki (Inazuma), Tori Tori Falcon (Pell), Tori Tori Albatross (Morgans), Inu Inu Tanuki (Bunbuku), Batto Batto (Stussy), Yomi Yomi (Brook), Hana Hana (Robin), Pamu Pamu (Gladius), Juku Juku (Shinobu), Kame Kame (Pekoms), Oshi Oshi (Morley), Hoya Hoya (Daifuku), Inu Inu Jackal (Chaka), Beta Beta (Trebol), Mira Mira (Brulee), Ori Ori (Hina), Sai Sai (Minorhinoceros), Ton Ton (Machvise)
 
@@ -86,7 +89,10 @@ Future Fruits: Gabu Gabu (Vasco Shot), Toshi Toshi (Bonney), Oto Oto (Apoo), Uma
 
 ## Epic Devil Fruits
 
-1. [Riki Riki no Mi](/Abilities/DevilFruit/RikiRikiNoMi)
+1. [Gomu Gomu no Mi, Model: Boundman](/Abilities/DevilFruit/GomuGomuNoMiModelBoundman)
+2. [Gomu Gomu no Mi, Model: Snakeman](/Abilities/DevilFruit/GomuGomuNoMiModelSnakeman)
+3. [Gomu Gomu no Mi, Model: Tankman](/Abilities/DevilFruit/GomuGomuNoMiModelTankman)
+4. [Riki Riki no Mi](/Abilities/DevilFruit/RikiRikiNoMi)
 
 Future Fruits: Karu Karu (Urouge), Bari Bari (Bartolomeo), Bisu Bisu (Cracker), Hito Hito (Chopper), Bara Bara (Buggy), Neko Neko Leopard (Lucci), Wapu Wapu (Van Augur), Ishi Ishi (Pica), Deka Deka (San Juan Wolf), Pero Pero (Perospero), Shibo Shibo (Smoothie), Netsu Netsu (Oven), Shima Shima (Pizarro), Wara Wara (Hawkins), Aro Aro (Gunko), Iba Iba (Sommers), Fude Fude (Kanjuro), Inu Inu Wolf (Jabra), Hebi Hebi Anaconda (Sandersonia), Hebi Hebi King Cobra (Marigold), Tama Tama (Tamago), Inu Inu Hound (Hound), Kumo Kumo (Onigumo), Mero Mero (Hancock), Shiku Shiku (Doc Q), Maki Maki (Raizo)
 
@@ -126,7 +132,7 @@ Future Fruits: Kumo Kumo Rosamygale (Black Maria), Gasu Gasu (Caesar), Mochi Moc
 
 1. [Goro Goro no Mi](/Abilities/DevilFruit/GoroGoroNoMi)
 
-Future Fruits: Tori Tori Phoenix (Marco), Yami Yami (Blackbeard), Gomu Gomu (Luffy), Soru Soru (Big Mom), Gura Gura (Blackbeard/Whitebeard), Hito Hito Daibutsu (Sengoku), Uo Uo Seiryu (Kaido), Inu Inu Kyubi (Catarina Devon), Hebi Hebi Yamata (Orochi), Hito Hito Onyudo (Onimaru), Inu Inu Okuchi (Yamato), Uma Uma Pegasus (Stronger), Ryu Ryu Kirin (Killingham), Ryu Ryu Niddhoggr (Loki), Ushi Ushi Gyuki (Saturn), Mushi Mushi Sandworm (Ju Peter), Uma Uma Bakotsu (Nusjuro), Tori Tori Itsumade (Mars), Buta Buta Houki (Warcury), Inu Inu Cerberus (Shamrock's Sword), Risu Risu Ratatoskr (Ragnir), Tori Tori Nue (Toratsugu), Magu Magu (Akainu), Hie Hie (Aokiji), Pika Pika (Kizaru), Ope Ope (Law)
+Future Fruits: Tori Tori Phoenix (Marco), Yami Yami (Blackbeard), Hito Hito Nika (Luffy), Soru Soru (Big Mom), Gura Gura (Blackbeard/Whitebeard), Hito Hito Daibutsu (Sengoku), Uo Uo Seiryu (Kaido), Inu Inu Kyubi (Catarina Devon), Hebi Hebi Yamata (Orochi), Hito Hito Onyudo (Onimaru), Inu Inu Okuchi (Yamato), Uma Uma Pegasus (Stronger), Ryu Ryu Kirin (Killingham), Ryu Ryu Niddhoggr (Loki), Ushi Ushi Gyuki (Saturn), Mushi Mushi Sandworm (Ju Peter), Uma Uma Bakotsu (Nusjuro), Tori Tori Itsumade (Mars), Buta Buta Houki (Warcury), Inu Inu Cerberus (Shamrock's Sword), Risu Risu Ratatoskr (Ragnir), Tori Tori Nue (Toratsugu), Magu Magu (Akainu), Hie Hie (Aokiji), Pika Pika (Kizaru), Ope Ope (Law), Akuma (Imu)
 
 | Level | Total XP | Per Level |
 |-------|----------|-----------|
